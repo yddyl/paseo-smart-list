@@ -1,0 +1,15 @@
+{
+  "id": "paseo-smart-list",
+  "name": "Smart List",
+  "description": "Auto-continue numbered, bullet, and checklist items in the composer on newline.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.22.4"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "列表自动续行",
+      "description": "在输入框中输入 1. / - / · / - [ ] 后换行自动续写下一项，空项再换行自动退出列表。"
+    }
+  }
+}
